@@ -1,0 +1,124 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Portfolio — HOUNDEKON Léwis Gontran</title>
+  <meta name="description" content="Portfolio — projets web, productions graphiques, articles et contenus." />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/style.css" />
+</head>
+<body>
+  <div class="bg-orbs" aria-hidden="true">
+    <span class="orb o1"></span>
+    <span class="orb o2"></span>
+    <span class="orb o3"></span>
+  </div>
+
+  <header class="wrap top">
+    <nav class="nav">
+      <a class="brand" href="#top">HLG<span class="dot">•</span>Portfolio</a>
+      <div class="navlinks">
+        <a href="#categories">Projets</a>
+        <a href="#contact">Contact</a>
+      </div>
+    </nav>
+
+    <section class="hero" id="top">
+      <div class="heroLeft">
+        <p class="pill">Portfolio • Dernière génération</p>
+        <h1>HOUNDEKON Léwis Gontran</h1>
+        <p class="lead">
+          Sélection de réalisations : <strong>projets web</strong>, <strong>productions graphiques</strong>,
+          <strong>articles</strong> et <strong>fiches produits</strong>.
+          Explorez par catégorie, puis ouvrez les PDF en un clic.
+        </p>
+
+        <div class="ctaRow">
+          <a class="btn primary" href="#categories">Voir mes projets</a>
+          <a class="btn ghost" href="#contact">Me contacter</a>
+        </div>
+
+        <div class="stats" id="stats"></div>
+      </div>
+
+      <div class="heroRight">
+        <div class="showcaseCard">
+          <div class="showcaseTop">
+            <div class="avatar">HL</div>
+            <div class="showcaseText">
+              <div class="showcaseName">Portfolio</div>
+              <div class="showcaseSub">PDF • Web • Graphisme • Rédaction</div>
+            </div>
+          </div>
+          <div class="showcaseGrid" id="featured"></div>
+          <div class="showcaseFoot">
+            <button class="chip" id="openAll">Ouvrir la bibliothèque</button>
+            <button class="chip" id="openSites">Voir les sites web</button>
+          </div>
+        </div>
+      </div>
+    </section>
+  </header>
+
+  <main class="wrap">
+    <section class="sectionTitle" id="categories">
+      <h2>Bibliothèque de projets</h2>
+      <p>Vous ne voyez pas tout d’un coup : choisissez une catégorie pour explorer proprement.</p>
+    </section>
+
+    <section class="catGrid" id="catGrid"></section>
+
+    <section class="library" id="library">
+      <div class="libraryHead">
+        <div class="libraryTitle">
+          <h3 id="libraryH3">Sélection</h3>
+          <p id="libraryP">Choisissez une catégorie au-dessus pour afficher les projets.</p>
+        </div>
+
+        <div class="libraryTools">
+          <input class="search" id="search" placeholder="Rechercher (titre, tag, description)…" />
+          <button class="btn sm" id="clear">Réinitialiser</button>
+        </div>
+      </div>
+
+      <section class="grid" id="grid" aria-live="polite"></section>
+      <div class="empty" id="empty">
+        <div class="emptyTitle">Choisissez une catégorie</div>
+        <div class="emptyText">Cliquez sur une catégorie ci‑dessus, ou utilisez “Ouvrir la bibliothèque”.</div>
+      </div>
+    </section>
+
+    <section class="contact" id="contact">
+      <div class="contactCard">
+        <h2>Contact</h2>
+        <p>Une collaboration, un stage, ou un projet ? Écrivez-moi.</p>
+
+        <div class="contactGrid">
+          <a class="contactItem" href="mailto:lewishoundekon@gmail.com">
+            <span class="k">Email</span>
+            <span class="v">lewishoundekon@gmail.com</span>
+          </a>
+          <a class="contactItem" href="tel:+33759566968">
+            <span class="k">Téléphone</span>
+            <span class="v">+33 07 59 56 69 68</span>
+          </a>
+        </div>
+
+        <div class="contactRow">
+          <a class="btn primary" href="mailto:lewishoundekon@gmail.com">Envoyer un email</a>
+          <a class="btn ghost" href="tel:+33759566968">Appeler</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="wrap foot">
+    <span>© <span id="year"></span> — HOUNDEKON Léwis Gontran</span>
+  </footer>
+
+  <script src="assets/js/app.js"></script>
+</body>
+</html>
